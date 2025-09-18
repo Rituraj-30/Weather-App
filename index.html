@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="outside-div">
+    <div class="container">
+      <h1>Weather App</h1>
+
+      <div class="tab-box">
+        <p class="tab" data-user-weather>Your weather</p>
+        <p class="tab" data-search-weather>Search Weather</p>
+      </div>
+
+
+
+
+      <form action="" class="form-box" data-search>
+        <input type="text" placeholder="Search your city...." data-search-input>
+        <button type="submit" class="btn">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </form>
+
+      <div class="weather-box">
+        <div class="sub-location-box location-box">
+          <img src="location2-removebg-preview.png" loading="lazy" width="80" height="80" alt="">
+          <p>Grant Location Access</p>
+          <p>Allow access to get weather information</p>
+          <button class="btn" data-grantAccess>Grant Access</button>
+        </div>
+      </div>
+
+
+
+
+      <div class="loading-box">
+        <i class="fa-solid fa-spinner fa-spin fa-2x"></i>
+        <p>Fetching weather data...</p>
+      </div>
+
+      <div class="error-box">
+        <i class="fa-solid fa-triangle-exclamation fa-2x"></i>
+        <p>❌ Oops! Something went wrong.</p>
+      </div>
+
+      <div class="userInfo sub-userInfo">
+        <div class="name">
+          <p data-city-name></p>
+          <img src="" alt="" data-country-icon>
+        </div>
+        <p data-weatherDesc=""></p>
+        <img src="" alt="" data-weatherIcon>
+        <p data-temp></p>
+
+        <div class="para-box">
+          <div class="para">
+            <img src="windspeed.png" alt="">
+            <p>Windspeed</p>
+            <p data-windspeed></p>
+          </div>
+          <div class="para">
+            <img src="water.png" alt="">
+            <p>Humidity</p>
+            <p data-Humidity></p>
+          </div>
+          <div class="para">
+            <img src="cloud.png" alt="">
+            <p>Cloud</p>
+            <p data-cloud></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
